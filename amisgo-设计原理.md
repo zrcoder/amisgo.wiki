@@ -61,6 +61,6 @@ const htmlTemplate = `<!DOCTYPE html>
 </html>`
 ```
 
-比 Amis 本身的优势: 1. 强类型系统，减少写json 属性的笔误；2. 简化 Amis 的表达，Amis中各种 Form 组件对交互事件的描述还是比较复杂，amisgo 希望简化这一部分，变得明白晓畅。
+比 Amis 本身的优势: 1. 强类型系统，减少写json 属性的笔误；2. 简化 Amis 的表达，Amis中各种 Form 组件对交互事件的描述还是比较复杂，amisgo 希望借助回调函数等简化这一部分，变得明白晓畅。
 
 
