@@ -13,7 +13,7 @@ kubectl get namespace
 hugo serve
 ```
 
-这类工具的编写，go 标准库有 flag 包，另有 spf13/cobra 和 urfave/cli 两个库，都很好用，cobra 的作者同时也是 hugo 工具的作者。
+这类工具的编写，go 标准库有 flag 包，另有 spf13/cobra 和 urfave/cli 两个三方库，都很好用，cobra 的作者同时也是 hugo 工具的作者。
 
 2. 带上色彩，较复杂的 TUI，经典的如 vim/neovim 编辑器， 实际 neovim 加上插件就可以组成一个不错的 IDE。
 
