@@ -81,6 +81,14 @@ Go 从 1.11 版本加入了对 WebAssymbly 的支持， 见 https://go.dev/wiki/
 
 虽然基于 Go + WebAssymbly 的大部分库和应用都沉寂了，但坚挺的还是有，最推荐的一个是 https://github.com/maxence-charriere/go-app ，类似 react， 用声明式语法写前端。个人基于该库维护有一个简单应用 [ndor](https://ndor.netlify.app)。
 
+有个问题是编译出来的 wasm 文件体积比较大，因为带了 go 的 运行时和 gc 等。目前还没有一个较好的解决办法。
+
 ### amisgo
 
 就是当前这个项目。见下篇。
+
+## 体会
+
+用 Go 写客户端，不怎么成熟，最大的问题是生态贫乏。可以先做和Js生态兼容的框架。
+
+用 Go 比用 Js 好在哪里？仁者见仁智者见智，我认为有强类型、工程管理方面的优势，当然，要先解决那些劣势再来提优势。
