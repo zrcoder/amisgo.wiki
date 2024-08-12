@@ -1,4 +1,4 @@
-本文客户端指terminal、手机、pc桌面及浏览器web应用，凡涉及用户交互的地方， 或称前端。
+这里的客户端或称前端，指 terminal、手机、pc桌面及浏览器 web应用，凡有用户交互的地方皆可称也。
 
 客户端并非 Go 擅场， 这里仅分享个人相关经历体会。
 
@@ -77,7 +77,7 @@ err := tmpl.Execute(someWriter, data)
 
 ### Go + WebAssembly
 
-Go 从 1.11 版本加入了对 WebAssymbly 的支持， 见 https://go.dev/wiki/WebAssembly 。这使得 Go 和 Js 互相交互成为可能。之后涌现了一大批框架和库，不过现在还活跃的很少了。基于 WebAssymbly 的应用示例，比较深入和有意思的是 https://goplay.space/#draw ，首先，从头手撸了一个代码编辑器，虽然没有像monaco-editor那么强大，但是对该项目而言已经足够，也给大家一个从头手撸的参考；其次利用 cavas 实现了简单的海龟作图模块 —— 可惜这个库现在也沉寂了。
+Go 从 1.11 版本加入了对 WebAssymbly 的支持， 见 https://go.dev/wiki/WebAssembly 。这使得 Go 和 Js 交互成为可能。之后涌现了不少框架和库，不过现在还活跃的很少了。基于 WebAssymbly 的应用，比较深入和有意思的是 https://goplay.space/#draw ，首先，从头手撸了一个代码编辑器，虽然没有像monaco-editor那么强大，但是对该项目而言已经足够，也给大家一个从头手撸的参考；其次利用 cavas 实现了简单的海龟作图模块 —— 可惜这个库现在也沉寂了。
 
 虽然基于 Go + WebAssymbly 的大部分库和应用都沉寂了，但坚挺的还是有，最推荐的一个是 https://github.com/maxence-charriere/go-app ，类似 react， 用声明式语法写前端。个人基于该库维护有一个简单应用 [ndor](https://ndor.netlify.app)。
 
