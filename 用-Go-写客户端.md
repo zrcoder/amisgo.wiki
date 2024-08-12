@@ -77,7 +77,7 @@ err := tmpl.Execute(someWriter, data)
 
 ### Go + WebAssembly
 
-Go 从 1.11 版本加入了对 WebAssymbly 的支持， 见 https://go.dev/wiki/WebAssembly 。这使得 Go 和 Js 交互成为可能。之后涌现了不少框架和库，不过现在还活跃的很少了。基于 WebAssymbly 的应用，比较深入和有意思的是 https://goplay.space/#draw ，首先，从头手撸了一个代码编辑器，虽然没有像monaco-editor那么强大，但是对该项目而言已经足够，也给大家一个从头手撸的参考；其次利用 cavas 实现了简单的海龟作图模块 —— 可惜这个库现在也沉寂了。
+Go 从 1.11 版本加入了对 WebAssymbly 的支持， 见 https://go.dev/wiki/WebAssembly 。这使得 Go 和 Js 交互成为可能。之后涌现了不少框架和库，不过现在还活跃的很少了。基于 WebAssymbly 的应用，比较深入和有意思的是 https://goplay.space/#draw ，首先，从头手撸了一个代码编辑器，虽然没有像monaco-editor那么强大，但是对该项目而言已经足够，也给大家一个从头手撸的参考；其次利用 cavas 实现了简单的海龟作图模块 —— 可惜这个项目现在也沉寂了。
 
 虽然基于 Go + WebAssymbly 的大部分库和应用都沉寂了，但坚挺的还是有，最推荐的一个是 https://github.com/maxence-charriere/go-app ，类似 react， 用声明式语法写前端。个人基于该库维护有一个简单应用 [ndor](https://ndor.netlify.app)。
 
@@ -91,6 +91,6 @@ Go 的 WebAssymbly 有个问题是编译出来的 wasm 文件体积比较大，�
 
 ## 体会
 
-用 Go 写客户端，不怎么成熟，最大的问题是生态贫乏。可以先做和Js生态兼容的框架。
+用 Go 写客户端，不怎么成熟，最大的问题是生态贫乏， 就比如上边推荐的 go-app， 框架不错，但是没有多少现成组件库可用。可以先做和Js生态兼容的框架。
 
 用 Go 比用 Js 好在哪里？仁者见仁智者见智，我认为有强类型、工程管理方面的优势，当然，要先解决那些劣势再来提优势。所幸要解决那些劣势，并不是非常困难。
