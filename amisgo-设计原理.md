@@ -1,6 +1,6 @@
 amisgo 基于百度的 [Amis 框架](https://aisuda.bce.baidu.com/amis/zh-CN/docs/index)，Amis 允许用 JSON 配置来定义页面。
 
-amisgo 基于一个简单的想法：用 Go 的 struct 定义各种组件，然后把组件转成 json，用 Go template 的方式渲染一个 Amis SDK 支持的 html。
+amisgo 的想法很简单：用 Go 的 struct 定义各种组件，然后把组件转成 json，用 Go template 的方式渲染一个 Amis SDK 支持的 html。
 
 ```html
 package amisgo
