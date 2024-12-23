@@ -1,15 +1,1 @@
-amisgo 是一个为 Go 开发者提供的低代码前端框架，由百度 [Amis](https://aisuda.bce.baidu.com/amis) 驱动。  
-amisgo 这个名称将 amis 和 go 结合在一起，巧的是在祖鲁语中意为"朋友"。
-
-## 背景
-
-1. [用 Go 写前端](1-用-Go-写前端)
-2. [amisgo 设计原理](2-amisgo-设计原理)
-3. [生成 comp 目录下的代码](3-生成-comp-目录下的代码)
-
-## 教程
-
-1. [快速开始](4-快速开始)
-2. [前端还是后端](5-前端还是后端)
-3. [简化交互代码](6-简化交互代码)
-4. [和其他框架集成](7-和其他框架集成)
+Moved to our [documentation](https://amisgo-doc.pages.dev).
