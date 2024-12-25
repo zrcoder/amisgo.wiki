@@ -1,1 +1,1 @@
-Moved to our [documentation](https://amisgo-doc.pages.dev).
+Moved to our [documentation](https://amisgo.pages.dev).
